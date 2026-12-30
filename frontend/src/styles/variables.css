@@ -1,0 +1,35 @@
+
+:root {
+  --black: #080808;
+  --charcoal: #151515;
+  --white: #ffffff;
+  --soft: #f5f5f2;
+
+  /* Shiny Metallic Dusty Rose */
+  --dusty-rose: #B5A0A4;
+  --dusty-rose-muted: #927D82;
+  --dusty-rose-highlight: #F8F0F2;
+  --dusty-rose-light: #E8D9DD;
+  --dusty-rose-dark: #8F777D;
+
+  /* Metallic Dusty Rose Shine */
+  --dusty-rose-shine: linear-gradient(
+    135deg,
+    #927D82 0%,
+    #D8C2C8 15%,
+    #F8F0F2 30%,
+    #B5A0A4 45%,
+    #FFFFFF 50%,
+    #D8C2C8 65%,
+    #F2E8EB 80%,
+    #927D82 100%
+  );
+
+  --burgundy: #520a1c;
+
+  --display: 'Bodoni Moda', Didot, serif;
+  --body: 'Jost', 'Noto Sans Sinhala', system-ui, sans-serif;
+
+  --pad: clamp(20px, 5vw, 80px);
+  --nav-h: 76px;
+}
